@@ -1,0 +1,61 @@
+{
+  "player_wasp_panic": {
+    "files": [
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f000",
+        "url": "assets/player_wasp_panic/frame_000.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f001",
+        "url": "assets/player_wasp_panic/frame_001.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f002",
+        "url": "assets/player_wasp_panic/frame_002.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f003",
+        "url": "assets/player_wasp_panic/frame_003.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f004",
+        "url": "assets/player_wasp_panic/frame_004.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f005",
+        "url": "assets/player_wasp_panic/frame_005.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f006",
+        "url": "assets/player_wasp_panic/frame_006.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f007",
+        "url": "assets/player_wasp_panic/frame_007.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f008",
+        "url": "assets/player_wasp_panic/frame_008.png"
+      },
+      {
+        "type": "image",
+        "key": "player_wasp_panic__f009",
+        "url": "assets/player_wasp_panic/frame_009.png"
+      },
+      {
+        "type": "animation",
+        "key": "player_wasp_panic__anims",
+        "url": "assets/player_wasp_panic/animation.json"
+      }
+    ]
+  }
+}
